@@ -763,6 +763,15 @@
     color: var(--gray-900);
   }
 
+  /* ===== REFERENCES ===== */
+  .references-section { background: var(--white); padding: 50px 40px; border-top: 1px solid var(--gray-300); }
+  .references-inner { max-width: 1200px; margin: 0 auto; }
+  .references-title { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--gray-900); margin-bottom: 20px; }
+  .references-list { padding-left: 22px; }
+  .references-list li { font-size: 0.85rem; color: var(--gray-700); line-height: 1.6; margin-bottom: 10px; }
+  .references-list a { color: var(--teal-dark); word-break: break-all; }
+  @media (max-width: 900px) { .references-section { padding: 40px 20px; } }
+
   /* ===== RESPONSIVE ===== */
   @media (max-width: 900px) {
     .timeline::before {
@@ -875,19 +884,19 @@
   <div class="header-content">
     <div class="header-badge">📐 Methodological Framework</div>
     <h1>Development & Psychometric Evaluation of a <span>Measurement Tool</span></h1>
-    <p class="header-subtitle">A Comprehensive Methodological Framework Based on COSMIN Standards — Interactive Roadmap Dashboard</p>
+    <p class="header-subtitle">A Comprehensive Methodological Framework Based on COSMIN Standards — Interactive Roadmap Dashboard (updated to the COSMIN Reporting Guideline 2.0, 2025)</p>
     <div class="header-stats">
       <div class="stat-item">
         <span class="stat-number">12</span>
         <span class="stat-label">Development Steps</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">5</span>
-        <span class="stat-label">Validity Types</span>
+        <span class="stat-number">9</span>
+        <span class="stat-label">Measurement Properties</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">∞</span>
-        <span class="stat-label">Iterative Cycles</span>
+        <span class="stat-number">68</span>
+        <span class="stat-label">Reporting Items (COSMIN 2.0)</span>
       </div>
     </div>
   </div>
@@ -932,17 +941,47 @@
         <p class="principle-text">Ensure methodological transparency and reproducibility</p>
       </div>
       <div class="principle-card">
-        <div class="principle-icon"></div>
-        <p class="principle-text">Use adequate sample size (≥ 5–10 respondents per item for factor analysis; larger for CFA)</p>
+        <div class="principle-icon">📊</div>
+        <p class="principle-text">Use an adequate, justified sample size for every analysis (factor analysis: ≥ 5–7 respondents per item and at least 100)</p>
       </div>
       <div class="principle-card">
         <div class="principle-icon">⚖️</div>
         <p class="principle-text">Consider ethical approval and informed consent</p>
       </div>
+      <div class="principle-card">
+        <div class="principle-icon">🎯</div>
+        <p class="principle-text">Define hypotheses and criteria for good measurement properties a priori, before analysing the data</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">📝</div>
+        <p class="principle-text">Report according to the COSMIN Reporting Guideline 2.0 (Gagnier et al., 2025)</p>
+      </div>
     </div>
     <div class="principles-footer">
       <p>This framework is iterative; revisions may be required at multiple stages based on empirical evidence and expert judgment.</p>
     </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="references-section">
+  <div class="references-inner">
+    <h2 class="references-title">References</h2>
+    <ol class="references-list">
+        <li>Gagnier JJ, Tavares de Arruda G, Terwee CB, Mokkink LB. COSMIN reporting guideline for studies on measurement properties of patient-reported outcome measures: version 2.0. <em>Qual Life Res</em>. 2025;34:1901–1911. PMID: 40153128. <a href="https://doi.org/10.1007/s11136-025-03950-x" target="_blank" rel="noopener">doi.org/10.1007/s11136-025-03950-x</a></li>
+        <li>Mokkink LB, Terwee CB, Patrick DL, et al. The COSMIN study reached international consensus on taxonomy, terminology, and definitions of measurement properties. <em>J Clin Epidemiol</em>. 2010;63(7):737–745. <a href="https://doi.org/10.1016/j.jclinepi.2010.02.006" target="_blank" rel="noopener">doi.org/10.1016/j.jclinepi.2010.02.006</a></li>
+        <li>Mokkink LB, de Vet HCW, Prinsen CAC, et al. COSMIN Risk of Bias checklist for systematic reviews of patient-reported outcome measures. <em>Qual Life Res</em>. 2018;27(5):1171–1179. <a href="https://doi.org/10.1007/s11136-017-1765-4" target="_blank" rel="noopener">doi.org/10.1007/s11136-017-1765-4</a></li>
+        <li>Prinsen CAC, Mokkink LB, Bouter LM, et al. COSMIN guideline for systematic reviews of patient-reported outcome measures. <em>Qual Life Res</em>. 2018;27(5):1147–1157. <a href="https://doi.org/10.1007/s11136-018-1798-3" target="_blank" rel="noopener">doi.org/10.1007/s11136-018-1798-3</a></li>
+        <li>Mokkink LB, Elsman EBM, Terwee CB. COSMIN guideline for systematic reviews of patient-reported outcome measures version 2.0. <em>Qual Life Res</em>. 2024;33(11):2929–2939. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11541334/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov/articles/PMC11541334/</a></li>
+        <li>Terwee CB, Prinsen CAC, Chiarotto A, et al. COSMIN methodology for evaluating the content validity of patient-reported outcome measures: a Delphi study. <em>Qual Life Res</em>. 2018;27(5):1159–1170. <a href="https://doi.org/10.1007/s11136-018-1829-0" target="_blank" rel="noopener">doi.org/10.1007/s11136-018-1829-0</a></li>
+        <li>Terwee CB, Bot SDM, de Boer MR, et al. Quality criteria were proposed for measurement properties of health status questionnaires. <em>J Clin Epidemiol</em>. 2007;60(1):34–42. <a href="https://doi.org/10.1016/j.jclinepi.2006.03.012" target="_blank" rel="noopener">doi.org/10.1016/j.jclinepi.2006.03.012</a></li>
+        <li>de Vet HCW, Terwee CB, Mokkink LB, Knol DL. <em>Measurement in Medicine: A Practical Guide</em>. Cambridge University Press; 2011. <a href="https://doi.org/10.1017/CBO9780511996214" target="_blank" rel="noopener">doi.org/10.1017/CBO9780511996214</a></li>
+        <li>Beaton DE, Bombardier C, Guillemin F, Ferraz MB. Guidelines for the process of cross-cultural adaptation of self-report measures. <em>Spine</em>. 2000;25(24):3186–3191. <a href="https://doi.org/10.1097/00007632-200012150-00014" target="_blank" rel="noopener">doi.org/10.1097/00007632-200012150-00014</a></li>
+        <li>Polit DF, Beck CT, Owen SV. Is the CVI an acceptable indicator of content validity? Appraisal and recommendations. <em>Res Nurs Health</em>. 2007;30(4):459–467. <a href="https://doi.org/10.1002/nur.20199" target="_blank" rel="noopener">doi.org/10.1002/nur.20199</a></li>
+        <li>Lawshe CH. A quantitative approach to content validity. <em>Pers Psychol</em>. 1975;28(4):563–575. <a href="https://doi.org/10.1111/j.1744-6570.1975.tb01393.x" target="_blank" rel="noopener">doi.org/10.1111/j.1744-6570.1975.tb01393.x</a></li>
+        <li>Hu L, Bentler PM. Cutoff criteria for fit indexes in covariance structure analysis. <em>Struct Equ Modeling</em>. 1999;6(1):1–55. <a href="https://doi.org/10.1080/10705519909540118" target="_blank" rel="noopener">doi.org/10.1080/10705519909540118</a></li>
+        <li>Cheung GW, Rensvold RB. Evaluating goodness-of-fit indexes for testing measurement invariance. <em>Struct Equ Modeling</em>. 2002;9(2):233–255. <a href="https://doi.org/10.1207/S15328007SEM0902_5" target="_blank" rel="noopener">doi.org/10.1207/S15328007SEM0902_5</a></li>
+    </ol>
   </div>
 </section>
 
@@ -959,254 +998,262 @@ const stepsData = [
   {
     id: 1,
     title: "Conceptualization of the Construct",
-    objective: "To clearly define the construct to be measured and establish the theoretical foundation.",
+    objective: "To clearly define the construct to be measured, the target population and the context of use, and to establish the theoretical foundation.",
     icon: "🧠",
     color: "maroon",
     activities: [
       "Define the construct and its boundaries",
-      "Conduct comprehensive literature review",
+      "Conduct a comprehensive literature review",
       "Develop a conceptual/theoretical framework",
       "Identify domains/dimensions and their relationships",
-      "Specify the target population and context",
+      "Specify the target population and context of use",
+      "Decide whether the measurement model is reflective or formative",
       "Formulate operational definitions"
     ],
     methods: [
       "Scoping / Systematic review",
       "Thematic analysis of literature",
       "Concept analysis",
-      "Expert consultation"
+      "Expert and patient consultation (concept elicitation)",
+      "<strong>Note:</strong> Factor analysis and internal consistency apply only to reflective models"
     ],
-    output: ["Conceptual framework", "Definition of domains", "Operational definitions", "Theoretical rationale"]
+    output: ["Conceptual framework", "Definition of domains", "Operational definitions", "Measurement model (reflective / formative)"]
   },
   {
     id: 2,
     title: "Item Generation",
-    objective: "To generate a comprehensive pool of items that adequately represent all aspects of the construct.",
+    objective: "To generate a comprehensive pool of items that adequately represents all aspects of the construct.",
     icon: "✏️",
     color: "teal",
     activities: [
       "Derive items from literature and existing tools",
-      "Conduct qualitative methods (e.g., interviews, focus groups) with target population",
+      "Conduct qualitative methods (e.g., interviews, focus groups) with the target population",
       "Elicit expert suggestions",
       "Ensure items reflect all domains",
-      "Draft initial item pool with clear wording and response options"
+      "Specify response options, recall period and scoring rules",
+      "<strong>If adapting an existing tool:</strong> translate and culturally adapt it here (forward translation, synthesis, back translation, expert committee, pre-testing), before any psychometric testing"
     ],
     methods: [
       "Qualitative content analysis",
       "Thematic saturation assessment",
-      "Expert panel brainstorming"
+      "Expert panel brainstorming",
+      "Translation guideline (Beaton et al., 2000) when adapting"
     ],
-    output: ["Initial item pool", "Item writing document", "Mapping of items to domains"]
+    output: ["Initial item pool", "Item writing document", "Mapping of items to domains", "Translation report (if adapted)"]
   },
   {
     id: 3,
     title: "Content Validity",
-    objective: "To evaluate the extent to which items are relevant, clear, and representative of the construct.",
+    objective: "To evaluate whether the items are relevant, whether the set is comprehensive, and whether the items are comprehensible (COSMIN).",
     icon: "👥",
     color: "gray",
     activities: [
-      "Assemble a panel of experts (usually 5–10)",
-      "Rate each item for relevance, clarity, simplicity on a 4-point scale",
-      "Revise items based on feedback"
+      "Ask patients from the target population about relevance, comprehensiveness and comprehensibility",
+      "Ask a panel of professionals/experts about relevance and comprehensiveness",
+      "Rate each item for relevance on a 4-point scale (for CVI)",
+      "Revise, add or remove items based on feedback"
     ],
     methods: [
-      "<strong>Quantitative Indices:</strong>",
-      "Content Validity Ratio (CVR)",
-      "Item-level Content Validity Index (I-CVI)",
-      "Scale-level Content Validity Index (S-CVI/Ave, S-CVI/UA)",
+      "<strong>COSMIN criteria:</strong> Relevance, Comprehensiveness, Comprehensibility",
+      "<strong>Commonly used supplementary indices (not part of COSMIN):</strong>",
+      "Content Validity Ratio (CVR, Lawshe) on a 3-point 'essential' scale; cut-off depends on panel size",
+      "Item-level CVI (I-CVI ≥ 0.78)",
+      "Scale-level CVI (S-CVI/Ave ≥ 0.90; S-CVI/UA)",
       "Modified Kappa statistic (optional)"
     ],
-    output: ["Retained / revised / removed items", "CVI, CVR, Kappa values", "Content validity report"]
+    output: ["Retained / revised / removed items", "Relevance, comprehensiveness and comprehensibility results", "CVI / CVR values (if used)"]
   },
   {
     id: 4,
-    title: "Face Validity",
-    objective: "To assess whether items appear appropriate, easy to understand, and acceptable to the target population.",
+    title: "Comprehensibility & Face Validity",
+    objective: "To check that respondents understand the items, instructions and response options as intended. In COSMIN this is part of content validity (comprehensibility), not a separate property.",
     icon: "🔍",
     color: "maroon",
     activities: [
-      "Administer items to a small sample (10–30)",
-      "Collect feedback on clarity, wording, and layout",
+      "Conduct cognitive interviews with a small sample of the target population (often 10–30)",
+      "Collect feedback on clarity, wording, instructions and layout",
       "Calculate item impact (if applicable)",
       "Refine items accordingly"
     ],
     methods: [
-      "<strong>Qualitative feedback</strong>",
-      "Item Impact Score (IIS) = Frequency (%) × Importance (mean)",
+      "<strong>Cognitive interviewing</strong> (think-aloud, verbal probing)",
+      "Item Impact Score (IIS) = Frequency (%) × Importance (mean); items with IIS ≥ 1.5 are usually retained",
       "Descriptive statistics"
     ],
-    output: ["Revised items for pilot testing", "Face validity report"]
+    output: ["Revised items for pilot testing", "Comprehensibility / face validity report"]
   },
   {
     id: 5,
     title: "Pilot Testing",
-    objective: "To evaluate the comprehensibility, feasibility, and initial psychometric properties of the tool.",
+    objective: "To evaluate the feasibility, comprehensibility and initial item performance of the tool.",
     icon: "📋",
     color: "teal",
     activities: [
-      "Administer draft tool to a pilot sample (n = 30–50)",
-      "Assess time to complete, missing data, and respondent burden",
+      "Administer the draft tool to a pilot sample (n = 30–50)",
+      "Assess time to complete, missing data and respondent burden",
       "Examine item response distributions",
-      "Conduct cognitive debriefing (optional)",
       "Revise items as needed"
     ],
     methods: [
       "Descriptive statistics (mean, SD, skewness, kurtosis)",
-      "Floor/ceiling effects (<15% desirable)",
+      "Floor/ceiling effects (< 15% of respondents at the lowest/highest score)",
       "Inter-item correlations (preliminary)"
     ],
     output: ["Refined instrument", "Pilot study report"]
   },
   {
     id: 6,
-    title: "Construct Validity",
-    objective: "To examine the underlying factor structure and determine whether the tool measures the intended construct.",
+    title: "Structural Validity",
+    objective: "To examine whether the scores adequately reflect the dimensionality of the construct (COSMIN: structural validity, part of construct validity).",
     icon: "🔗",
     color: "gray",
     activities: [
       "<strong>6A. EXPLORATORY FACTOR ANALYSIS (EFA)</strong>",
       "Assess factorability of data",
-      "Extract factors",
-      "Determine number of factors",
+      "Extract and retain factors",
       "Rotate factors for interpretability",
       "Remove problematic items",
-      "<br><strong>6B. CONFIRMATORY FACTOR ANALYSIS (CFA)</strong>",
-      "Specify measurement model based on theory/EFA",
-      "Assess model fit",
-      "Modify model if theoretically justified"
+      "<strong>6B. CONFIRMATORY FACTOR ANALYSIS (CFA)</strong>",
+      "Run CFA on an independent sample (or a separate random half), not the EFA sample",
+      "Specify the measurement model based on theory/EFA",
+      "Assess model fit; modify only if theoretically justified",
+      "<strong>6C. ALTERNATIVE: IRT / RASCH</strong>",
+      "Check unidimensionality, local independence, monotonicity and item fit"
     ],
     methods: [
-      "Kaiser-Meyer-Olkin (KMO) ≥ 0.60",
-      "Bartlett's test of sphericity (p < 0.05)",
+      "Sample size (COSMIN): ≥ 7 × number of items and ≥ 100 = very good; ≥ 5 × items and ≥ 100 = adequate",
+      "Kaiser-Meyer-Olkin (KMO) ≥ 0.60; Bartlett's test p < 0.05",
       "Extraction: Principal Axis Factoring / Maximum Likelihood",
-      "Retention: Eigenvalue > 1, Scree plot, Parallel analysis",
-      "Rotation: Varimax (orthogonal) or Promax (oblique)",
-      "Factor loadings ≥ 0.40 (ideal ≥ 0.50)",
-      "Communalities ≥ 0.30",
-      "Estimation: Maximum Likelihood (or robust methods)",
-      "Fit indices: χ²/df (< 3), CFI (≥ 0.90), TLI (≥ 0.90), RMSEA (≤ 0.08), SRMR (≤ 0.08)",
-      "Standardized factor loadings ≥ 0.50"
+      "Retention: Parallel analysis (preferred), Scree plot; Eigenvalue > 1 alone is not recommended",
+      "Rotation: Oblique (Promax/Oblimin) when factors are expected to correlate; Varimax only if they are not",
+      "Factor loadings ≥ 0.40 (ideal ≥ 0.50); Communalities ≥ 0.30",
+      "CFA estimation: Maximum Likelihood, or robust/WLSMV for ordinal items",
+      "<strong>COSMIN criteria for sufficient fit:</strong> CFI or TLI > 0.95, RMSEA < 0.06, SRMR < 0.08",
+      "Commonly accepted minimum: CFI/TLI ≥ 0.90, RMSEA ≤ 0.08; χ²/df < 3"
     ],
-    output: ["Factor structure", "Final set of items", "EFA and CFA reports"]
+    output: ["Factor structure", "Final set of items", "EFA, CFA (or IRT/Rasch) reports"]
   },
   {
     id: 7,
-    title: "Reliability",
-    objective: "To assess the consistency, stability, and measurement error of the instrument.",
+    title: "Reliability & Measurement Error",
+    objective: "To assess internal consistency, test–retest reliability and the measurement error of the scores.",
     icon: "🛡️",
     color: "maroon",
     activities: [
-      "Evaluate internal consistency",
-      "Assess test–retest reliability",
+      "Confirm unidimensionality of each scale/subscale first (step 6)",
+      "Evaluate internal consistency for each subscale separately",
+      "Re-administer to patients who are stable on the construct",
+      "Choose a time interval long enough to prevent recall but short enough for stability (often 1–2 weeks)",
       "Estimate measurement error"
     ],
     methods: [
-      "<strong>Internal Consistency:</strong> Cronbach's α (≥ 0.70), McDonald's ω (≥ 0.70), Composite Reliability (CR ≥ 0.70)",
-      "<strong>Test-retest Reliability:</strong> Intraclass Correlation Coefficient (ICC 2,1 or 2,k) (≥ 0.70)",
+      "<strong>Internal Consistency:</strong> Cronbach's α ≥ 0.70 (values > 0.95 may indicate redundancy), McDonald's ω ≥ 0.70, Composite Reliability ≥ 0.70",
+      "<strong>Test-retest Reliability:</strong> ICC two-way model, absolute agreement (e.g., ICC 2,1) ≥ 0.70; weighted kappa for ordinal items",
       "<strong>Measurement Error:</strong>",
-      "Standard Error of Measurement (SEM) = SD × √(1 − ICC)",
-      "Minimal Detectable Change (MDC95) = SEM × 1.96 × 2"
+      "Standard Error of Measurement: SEM = SD × √(1 − ICC)",
+      "Smallest Detectable Change (SDC, also called MDC95) = 1.96 × √2 × SEM",
+      "Limits of Agreement (Bland-Altman)"
     ],
-    output: ["Reliability coefficients", "SEM and MDC values", "Reliability report"]
+    output: ["Reliability coefficients", "SEM and SDC values", "Reliability report"]
   },
   {
     id: 8,
-    title: "Convergent and Discriminant Validity",
-    objective: "To determine the extent to which the tool correlates with related constructs and not with unrelated constructs.",
+    title: "Hypotheses Testing for Construct Validity",
+    objective: "To test whether scores relate to other measures and differ between groups as expected (convergent, discriminant and known-groups validity).",
     icon: "🎯",
     color: "teal",
     activities: [
+      "Formulate hypotheses a priori, with expected direction and magnitude of correlations or differences",
       "Administer alongside other validated instruments",
-      "Formulate hypotheses a priori",
-      "Analyze correlations and factor-based indices"
+      "Compare scores between known groups expected to differ",
+      "Report for each hypothesis whether the result matched it"
     ],
     methods: [
-      "<strong>Convergent Validity:</strong> Average Variance Extracted (AVE ≥ 0.50), high correlations with similar constructs (r ≥ 0.50)",
-      "<strong>Discriminant Validity:</strong> Fornell-Larcker criterion (√AVE > inter-construct correlations)",
-      "Heterotrait-Monotrait ratio (HTMT < 0.85)"
+      "<strong>Convergent:</strong> correlations with instruments measuring similar constructs (e.g., expected r ≥ 0.50)",
+      "<strong>Discriminant:</strong> lower correlations with unrelated constructs (e.g., expected r < 0.30)",
+      "<strong>Known-groups:</strong> t-test / ANOVA with effect size (Cohen's d)",
+      "<strong>COSMIN criterion:</strong> ≥ 75% of hypotheses confirmed = sufficient",
+      "Supplementary SEM indices (not part of COSMIN): AVE ≥ 0.50, Fornell-Larcker, HTMT < 0.85"
     ],
-    output: ["Correlation matrix", "AVE, HTMT, Fornell-Larcker results", "Validity report"]
+    output: ["List of hypotheses and results", "Correlation matrix", "Known-groups comparisons"]
   },
   {
     id: 9,
-    title: "Known-Groups / Criterion Validity (When Applicable)",
-    objective: "To examine the ability of the tool to distinguish between groups or predict an external criterion.",
+    title: "Criterion Validity (When a Gold Standard Exists)",
+    objective: "To assess how well scores agree with a gold standard. Applicable only when a reasonable gold standard exists, which the study must justify.",
     icon: "⚖️",
     color: "gray",
     activities: [
-      "Compare scores between known groups",
-      "Correlate with gold standard (concurrent)",
+      "Identify and justify the gold standard",
+      "Correlate with the gold standard (concurrent)",
       "Assess predictive validity (if longitudinal)"
     ],
     methods: [
-      "Independent t-test / ANOVA (known-groups)",
-      "Effect size (Cohen's d)",
-      "Pearson/Spearman correlation (concurrent)",
-      "Regression analysis, ROC analysis (predictive)",
-      "Sensitivity, specificity, AUC (if applicable)"
+      "Continuous scores: correlation with gold standard (r ≥ 0.70)",
+      "Dichotomous outcomes: ROC analysis, AUC ≥ 0.70",
+      "Sensitivity, specificity (if applicable)",
+      "Regression analysis (predictive)"
     ],
-    output: ["Between-group differences", "Correlations / regression results", "Criterion validity report"]
+    output: ["Justification of gold standard", "Correlation / AUC results", "Criterion validity report"]
   },
   {
     id: 10,
     title: "Responsiveness (Ability to Detect Change)",
-    objective: "To evaluate the instrument's sensitivity to change over time.",
+    objective: "To evaluate whether the instrument can detect change over time in the construct measured (COSMIN: validity of change scores).",
     icon: "📈",
     color: "maroon",
     activities: [
       "Administer before and after an intervention or over time",
-      "Define anchor or distribution-based approaches",
-      "Estimate Minimal Clinically Important Difference (MCID) when possible"
+      "Describe the intervention or exposure in the interim period",
+      "Formulate hypotheses a priori about expected changes",
+      "Use an external anchor (e.g., global rating of change) when available"
     ],
     methods: [
-      "Effect Size (ES) = Mean change / SD baseline",
-      "Standardized Response Mean (SRM) = Mean change / SD change",
-      "Guyatt's Responsiveness Index",
-      "MCID: Anchor-based, distribution-based (0.5 SD, SEM-based)"
+      "<strong>Construct approach:</strong> test hypotheses about correlations of change scores or differences between groups; ≥ 75% confirmed = sufficient",
+      "<strong>Criterion approach:</strong> AUC ≥ 0.70 against a gold standard or anchor of change",
+      "<strong>Note:</strong> Effect Size, SRM and Guyatt's index show the magnitude of change; COSMIN does not consider them adequate on their own as measures of responsiveness"
     ],
-    output: ["Responsiveness indices", "MCID (if estimated)", "Responsiveness report"]
+    output: ["Responsiveness hypotheses and results", "AUC (if criterion approach)", "Responsiveness report"]
   },
   {
     id: 11,
-    title: "Cross-Cultural Adaptation (If Translated)",
-    objective: "To ensure linguistic, cultural, and conceptual equivalence across languages/cultures.",
+    title: "Cross-Cultural Validity / Measurement Invariance",
+    objective: "To test whether items function equally across languages, cultures or other groups (e.g., sex, age). Translation itself is done earlier (step 2).",
     icon: "🌐",
     color: "teal",
     activities: [
-      "Forward translation (T1, T2)",
-      "Synthesis of translations",
-      "Back translation (BT1, BT2)",
-      "Expert committee review",
-      "Pre-testing / Cognitive debriefing",
-      "Finalization of the version",
-      "Measurement invariance testing"
+      "Define the group variable (e.g., language version, country, sex)",
+      "Collect data in each group with adequate sample size",
+      "Test measurement invariance or differential item functioning (DIF)"
     ],
     methods: [
-      "Equivalence assessment (semantic, idiomatic, experiential, conceptual)",
-      "Cognitive interview analysis",
-      "Measurement invariance (multi-group CFA): Configural → Metric → Scalar → Residual invariance"
+      "Multi-group CFA: Configural → Metric → Scalar → (Residual) invariance",
+      "Invariance supported if ΔCFI ≤ 0.01 between nested models",
+      "DIF analysis (ordinal logistic regression or IRT-based)"
     ],
-    output: ["Culturally adapted instrument", "Invariance results report"]
+    output: ["Invariance / DIF results", "Cross-cultural validity report"]
   },
   {
     id: 12,
-    title: "Final Instrument and Documentation",
-    objective: "To finalize the tool and provide guidance for appropriate use and interpretation.",
+    title: "Interpretability, Final Instrument & Reporting",
+    objective: "To finalize the tool, support the interpretation of scores, and report the study according to the COSMIN Reporting Guideline 2.0.",
     icon: "📖",
     color: "gray",
     activities: [
-      "Finalize items and scoring system",
-      "Develop scoring instructions",
-      "Establish interpretation guidelines",
-      "Prepare user manual",
+      "Finalize items and the scoring system",
+      "Describe score distributions, floor/ceiling effects and the minimal important change (MIC) where possible",
+      "Prepare scoring instructions and a user manual",
+      "Report using the COSMIN Reporting Guideline 2.0 (68 items: 31 general + 37 property-specific)",
       "Plan for future re-evaluation"
     ],
     methods: [
-      "Descriptive summary of psychometric properties",
-      "Evidence grading (e.g., COSMIN levels)",
-      "Reporting according to COSMIN, EQUATOR guidelines"
+      "Justify the sample size for every analysis, including subgroups",
+      "State criteria for good measurement properties before analysis, plus software and version",
+      "Report the amount of missing data, the reasons and how it was handled",
+      "Discuss whether each property is sufficient, limitations, generalizability and conflicts of interest",
+      "MIC: anchor-based methods preferred; distribution-based values (0.5 SD, SEM) are supportive only"
     ],
-    output: ["Final instrument", "Scoring manual", "Evidence summary", "User guide"]
+    output: ["Final instrument", "Scoring manual", "Interpretability data (MIC, floor/ceiling)", "Report following COSMIN Reporting Guideline 2.0"]
   }
 ];
 
